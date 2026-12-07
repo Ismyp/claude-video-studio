@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+player/.build/
+eingang/*
+!eingang/.gitkeep
+projekte/*
+!projekte/.gitkeep
